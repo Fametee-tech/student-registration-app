@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+.registration-app {
+  min-height: 100vh;
+  background: #f5f2eb;
+  color: #28362e;
+  font-family: "DM Sans", sans-serif;
+}
+.registration-header {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(20px, 6vw, 90px);
+  background: #fffefa;
+  border-bottom: 1px solid #e8e4db;
+}
+.registration-brand { display: flex; align-items: center; gap: 11px; }
+.registration-logo {
+  display: grid; place-items: center; width: 38px; height: 38px;
+  border-radius: 12px; background: #355c46; color: white;
+  font: 800 13px Manrope, sans-serif; letter-spacing: -.5px;
+}
+.registration-brand div { display: flex; flex-direction: column; gap: 3px; }
+.registration-brand strong { font: 700 14px Manrope, sans-serif; }
+.registration-brand span:last-child { color: #92958a; font-size: 10px; }
+.header-status { display: flex; align-items: center; gap: 8px; color: #81877c; font-size: 11px; }
+.header-status > span { width: 7px; height: 7px; border-radius: 50%; background: #78a17d; }
+
+.registration-main {
+  width: min(1120px, calc(100% - 48px));
+  margin: 58px auto 80px;
+  display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 56px;
+  align-items: start;
+}
+.registration-intro { padding-top: 12px; }
+.reg-eyebrow { margin: 0 0 12px; color: #8b9084; font-size: 10px; font-weight: 700; letter-spacing: 1.7px; }
+.registration-intro h1 { margin: 0 0 20px; font: 800 clamp(39px, 4.5vw, 54px)/1.1 Manrope, sans-serif; letter-spacing: -2.5px; }
+.registration-intro h1 em { color: #477052; font-style: normal; }
+.reg-intro-copy { max-width: 270px; color: #7b8177; font-size: 13px; line-height: 1.85; }
+.registration-stat {
+  display: flex; align-items: center; gap: 15px; margin-top: 38px;
+  padding-top: 22px; border-top: 1px solid #deded3;
+}
+.stat-number { color: #355c46; font: 700 39px Manrope, sans-serif; letter-spacing: -2px; }
+.stat-label { color: #8b9084; font-size: 11px; line-height: 1.6; }
+
+.registration-content { min-width: 0; }
+.student-form {
+  padding: 27px; border: 1px solid #e7e4db; border-radius: 18px;
+  background: #fffefa; box-shadow: 0 8px 28px rgba(47,55,43,.025);
+}
+.form-heading, .list-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.form-heading { margin-bottom: 25px; }
+.form-heading .reg-eyebrow, .list-heading .reg-eyebrow { margin-bottom: 6px; }
+.student-form h2, .list-heading h2 { margin: 0; font: 700 23px Manrope, sans-serif; letter-spacing: -.8px; }
+.form-step { color: #a1a397; font-size: 10px; }
+.student-form label { display: block; margin: 17px 0 8px; color: #5e695e; font-size: 11px; font-weight: 700; }
+.student-form input, .student-form select {
+  display: block; width: 100%; padding: 13px 14px; border: 1px solid #e8e6de;
+  border-radius: 9px; outline: none; background: #fff; color: #344137; font-size: 12px;
+}
+.student-form input:focus, .student-form select:focus { border-color: #9fb5a0; box-shadow: 0 0 0 3px rgba(53,92,70,.07); }
+.student-form input::placeholder { color: #b0b2a8; }
+.register-button {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  width: 100%; margin-top: 23px; padding: 14px 16px; border: 0; border-radius: 9px;
+  background: #355c46; color: white; font-size: 12px; font-weight: 700; cursor: pointer; transition: .2s;
+}
+.register-button:hover { background: #254333; transform: translateY(-1px); }
+.registration-notice { margin: 12px 0 0; color: #477052; font-size: 11px; line-height: 1.5; }
+
+.student-list-section { margin-top: 37px; }
+.list-heading { margin-bottom: 17px; }
+.student-count { padding: 7px 11px; border-radius: 999px; background: #e7e8de; color: #788073; font-size: 10px; }
+.registration-empty {
+  padding: 34px 20px; border: 1px dashed #d9ded4; border-radius: 15px; text-align: center;
+}
+.empty-symbol { display: grid; place-items: center; width: 38px; height: 38px; margin: 0 auto 12px; border-radius: 12px; background: #e8ede4; color: #477052; font-size: 22px; }
+.registration-empty h3 { margin: 0 0 8px; color: #4b584d; font: 700 16px Manrope, sans-serif; }
+.registration-empty p { max-width: 270px; margin: 0 auto; color: #92968b; font-size: 11px; line-height: 1.7; }
+.student-list { display: flex; flex-direction: column; gap: 9px; }
+.student-row {
+  display: flex; align-items: center; gap: 13px; padding: 15px;
+  border: 1px solid #e8e5dc; border-radius: 13px; background: #fffefa;
+}
+.student-index { display: grid; place-items: center; width: 34px; height: 34px; flex: 0 0 34px; border-radius: 10px; background: #e9eee6; color: #52715a; font: 700 11px Manrope, sans-serif; }
+.student-details { display: flex; flex-direction: column; gap: 5px; min-width: 0; flex: 1; }
+.student-details strong { overflow-wrap: anywhere; color: #344137; font-size: 12px; }
+.student-details span { color: #92968b; font-size: 10px; }
+.remove-student { width: 28px; height: 28px; border: 0; border-radius: 8px; background: transparent; color: #b08b81; font-size: 22px; cursor: pointer; }
+.remove-student:hover { background: #f8e9e5; color: #a33f35; }
+.registration-footer {
+  display: flex; justify-content: space-between; gap: 15px; padding: 22px clamp(20px, 6vw, 90px);
+  border-top: 1px solid #e6e2d8; color: #999c91; font-size: 10px;
+}
+
+@media (max-width: 850px) {
+  .registration-main { grid-template-columns: 1fr; gap: 30px; margin-top: 35px; }
+  .registration-intro h1 { font-size: 43px; }
+  .reg-intro-copy { max-width: 520px; }
+  .registration-stat { margin-top: 22px; }
+}
+@media (max-width: 560px) {
+  .registration-header { height: 66px; padding: 0 18px; }
+  .header-status { font-size: 9px; }
+  .registration-main { width: calc(100% - 32px); margin: 28px auto 48px; }
+  .student-form { padding: 18px; }
+  .student-form h2, .list-heading h2 { font-size: 20px; }
+  .registration-footer { padding: 20px 18px; flex-wrap: wrap; }
+}
